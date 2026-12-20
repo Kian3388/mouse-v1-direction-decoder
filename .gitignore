@@ -5,3 +5,16 @@ data/
 .vscode/
 .DS_Store
 Thumbs.db
+
+# Local research data, environments and development artifacts
+/data/
+/.venv/
+*.nwb
+**/.ipynb_checkpoints/
+__pycache__/
+/AGENTS.md
+/*IMPLEMENTATION.md
+/*REPORT.md
+/*REVIEW*.zip
+/cleanup_runner.py
+/cleanup_spec.json
