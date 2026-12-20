@@ -1,0 +1,4 @@
+evaluation,n_presentations,direction_correct,orientation_correct,direction_errors,opposite_direction_errors,direction_accuracy,collapsed_orientation_accuracy,opposite_error_fraction
+random,600,487,591,113,104,0.8116666666666666,0.985,0.9203539823008849
+block,600,429,562,171,133,0.715,0.9366666666666666,0.7777777777777778
+frequency,600,461,582,139,121,0.7683333333333333,0.97,0.8705035971223022
